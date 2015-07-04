@@ -8,7 +8,7 @@
          - `sysout` sends a message to the 'out' output stream with [Error] prefix
          - `syserr` sends a message to the 'err' output stream
          - `outofbound`  causes a java.lang.ArrayIndexOutOfBoundsException
-         - `gedtest` causes a simple exception with 'GED TEST EXCEPTION!' message
+         - `gedtest` causes a simple exception with custom message
          - `cache10` tests the cache with 10 errors
          - `cache100` tests the cache with 100 errors
          - `tps` sends a TPS warning
