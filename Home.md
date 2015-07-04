@@ -9,8 +9,8 @@ I hope you find your answer. If not, [send me a PM](https://www.spigotmc.org/mem
 > * [Setup](pageN) `Advanced Mode` with `SQL Query` transfer
 
 ### Other pages
-> * [Feature list](pageN)
-> * [Commands and Permissions](pageN)
+> * [Feature list](https://github.com/Gerviba/GlobalErrorDetector/wiki/Feature-list)
+> * [Commands and Permissions](https://github.com/Gerviba/GlobalErrorDetector/wiki/Commands-and-Permissions)
 
 ### Videos
 
