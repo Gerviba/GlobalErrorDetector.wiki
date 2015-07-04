@@ -1,5 +1,3 @@
-# Feature list
-
 ### Plugin features:
  * Detect all exceptions which is printed to the console
  * Detect all lines which contains `error`, `critical` or `failure` words
