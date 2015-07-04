@@ -1,5 +1,3 @@
-# Commands and Permissions
-
 ### Commands:
  * `/ged info` - Prints out some informations.
  * `/ged test <type>` - Tests your connection.
